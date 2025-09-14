@@ -1,0 +1,20 @@
+{
+  "name": "sparse-array-vs-es6-map",
+  "version": "1.0.0",
+  "description": "Performance comparison of numeric key access between sparse array and es6 map",
+  "private": true,
+  "scripts": {},
+  "keywords": [
+    "benchmark",
+    "performance",
+    "js",
+    "es6",
+    "sparse array"
+  ],
+  "author": "Phryxia",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
